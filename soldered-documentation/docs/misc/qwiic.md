@@ -10,6 +10,8 @@ pagination_prev: null
 
 ## What's Qwiic?
 
+Qwiic is a 4-pin I2C connector standard originally designed by SparkFun Electronics. Soldered Electronics has adopted the same approach and the name.
+
 <CenteredImage src="/img/easyc-about.png" alt="Qwiic (formerly easyC) demonstration" width="350px" />
 
 **Qwiic** is a **solder-free, plug-and-play connection system** designed for **I2C communication** between microcontroller boards, sensors, and actuators. With Qwiic, you can **focus on coding and prototyping** without dealing with messy wiring or soldering.  
