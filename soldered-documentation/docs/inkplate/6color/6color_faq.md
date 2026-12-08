@@ -104,7 +104,7 @@ void loop()
 }
 ```
 
-<WarningBox>A full refresh on this panel takes about 12 seconds, so 30 cycles will keep the board busy for roughly 12 minutes. Leave it running and come back to it.</WarningBox>
+<WarningBox>A full refresh on this panel takes about 30 seconds and each cycle does two refreshes, so 30 cycles will keep the board busy for roughly 30 minutes. Leave it running and come back to it.</WarningBox>
 
 #### 2. Check the e-paper flat cable connector
 If artifacts persist after cleaning or appear as long vertical lines or streaks, it may indicate a loose, improperly connected, or possibly **damaged** flat cable.

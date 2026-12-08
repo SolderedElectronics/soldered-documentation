@@ -30,7 +30,7 @@ The **AC057TC1** is a **5.65-inch** e-paper panel from **E Ink Holdings Inc.**, 
 
 It has a **600 × 448 resolution (132 DPI)**, a reflective matte finish, and displays **7 colors:** black, white, red, yellow, blue, green and orange. Note the narrow operating range of **15°C to 35°C**, which is tighter than the monochrome Inkplates.
 
-Color costs you refresh time. A full refresh takes about **12 seconds**, and the panel cannot do partial updates at all, so plan your project around occasional redraws rather than anything animated.
+Color costs you refresh time. A full refresh takes about **30 seconds**, and the panel cannot do partial updates at all, so plan your project around occasional redraws rather than anything animated.
 
 See the table below for detailed specifications:  
 

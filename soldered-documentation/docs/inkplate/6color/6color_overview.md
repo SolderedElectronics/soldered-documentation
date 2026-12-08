@@ -16,7 +16,7 @@ tags:
 
 **Inkplate 6COLOR** is a 5.65-inch color e-paper display with an ESP32 behind it. The panel shows **7 colors**: black, white, red, yellow, blue, green and orange. Like every e-paper display it keeps the image with the power off, and it stays readable in direct sunlight.
 
-The trade-off for color is speed. A full refresh takes around **12 seconds** and there is no partial update, so this board suits things you redraw now and then: a weather panel, a photo frame, a dashboard on the wall. It draws **18 µA in deep sleep**, so a battery lasts a long time between those redraws.
+The trade-off for color is speed. A full refresh takes around **30 seconds** and there is no partial update, so this board suits things you redraw now and then: a weather panel, a photo frame, a dashboard on the wall. It draws **18 µA in deep sleep**, so a battery lasts a long time between those redraws.
 
 There is a microSD slot, a real-time clock with a coin-cell backup, and you can program it in Arduino or MicroPython. Enclosure and battery kits are available if you want it finished rather than bare.
 
@@ -43,7 +43,7 @@ There is a microSD slot, a real-time clock with a coin-cell backup, and you can 
 - **Display Size:** 5.65" color e-paper (AC057TC1)
 - **Resolution:** 600 × 448 pixels
 - **Color Support:** 7 colors (Black, White, Red, Yellow, Blue, Green, Orange)
-- **Refresh Time:** ~12 seconds (full refresh; no partial update)
+- **Refresh Time:** ~30 seconds (full refresh; no partial update)
 - **Microcontroller:** ESP32-WROVER (Wi-Fi + Bluetooth 4.2 BR/EDR and BLE)
 - **Power Supply:** USB or Li-Ion battery (charger onboard)
 - **Power Consumption:** 18 µA in deep sleep mode

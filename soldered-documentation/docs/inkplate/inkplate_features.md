@@ -223,7 +223,7 @@ import FeatureComparison from '@site/src/components/FeatureComparison';
     "Color": "Yes (Black, White, Red, Yellow, Green, Blue, Orange)",
     "Partial update": "No",
     "Touchscreen": "No",
-    "Full refresh time": "12 s",
+    "Full refresh time": "30 s",
     "Fast refresh time": "–",
     "Grayscale levels": "8",
     "Battery option": "Yes (1200mAh), available [here](https://soldered.com/product/li-ion-battery-1200mah-3-7v/)",

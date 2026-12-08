@@ -50,7 +50,7 @@ void loop()
   ]}
 />
 
-<InfoBox>Inkplate 6COLOR has no partial update. The color panel can only do a full refresh, which takes about 12 seconds, so `display()` is the only way to get the frame buffer onto the screen.</InfoBox>
+<InfoBox>Inkplate 6COLOR has no partial update. The color panel can only do a full refresh, which takes about 30 seconds, so `display()` is the only way to get the frame buffer onto the screen.</InfoBox>
 
 ---
 
